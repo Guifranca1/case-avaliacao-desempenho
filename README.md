@@ -203,10 +203,6 @@ Google Apps Script (V8), HtmlService, LockService, CacheService, PropertiesServi
 - **Privacidade e governança:** dados mínimos, acesso restrito, trilha de auditoria e aviso LGPD.
 - **Qualidade:** testes automatizados sem dependência de serviços externos.
 
-## Contato
-
-**[SEU NOME]** · [LinkedIn](https://www.linkedin.com/in/SEU-PERFIL) · [seu.email@exemplo.com](mailto:seu.email@exemplo.com)
-
 O código-fonte fica em um repositório privado. Acesso para avaliação técnica sob pedido.
 
 ---
