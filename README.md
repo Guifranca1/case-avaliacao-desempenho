@@ -21,7 +21,6 @@
 11. [Limitações e próximos passos](#limitações-e-próximos-passos)
 12. [Tecnologias](#tecnologias)
 13. [Competências demonstradas](#competências-demonstradas)
-14. [Contato](#contato)
 
 ## Resumo executivo
 
